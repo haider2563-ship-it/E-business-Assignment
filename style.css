@@ -1,0 +1,179 @@
+/* style.css — futuristic, readable, and matching the site assignment */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Orbitron:wght@500&display=swap');
+
+:root{
+  --bg1: linear-gradient(180deg,#071021 0%, #122032 100%);
+  --glass: rgba(255,255,255,0.04);
+  --accent: #00f7ff;
+  --muted: #cfe8ee;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family: 'Poppins',sans-serif;
+  background: var(--bg1);
+  color: #eaf7fb;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.55;
+  cursor: url('https://upload.wikimedia.org/wikipedia/commons/d/dd/Cursor-pointer-fill-svg.svg'), pointer;
+  background-size: 200% 200%;
+  animation: background-pan 15s ease infinite;
+}
+
+@keyframes background-pan {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 28px;
+  position:sticky;
+  top:0;
+  backdrop-filter: blur(6px);
+  background: rgba(3,10,18,0.45);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  z-index: 1000;
+}
+.brand{
+  font-family:'Orbitron',sans-serif;
+  font-weight:500;
+  font-size:1.4rem;
+  color:var(--accent);
+}
+.nav{
+  display:flex;
+  list-style:none;
+  gap:20px;
+}
+.nav a{
+  color:var(--muted);
+  text-decoration:none;
+  font-weight:400;
+  padding:8px 12px;
+  border-radius:6px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.nav a:hover, .nav a.active{
+  background:rgba(0,247,255,0.1);
+  color:var(--accent);
+  transform: scale(1.1);
+}
+
+/* MAIN CONTENT SECTIONS */
+main, section{padding:60px 0}
+.container{
+  width:90%;
+  max-width:1100px;
+  margin:0 auto;
+}
+.page-title{
+  font-family:'Orbitron',sans-serif;
+  font-weight:500;
+  font-size:3rem;
+  color:var(--accent);
+  text-align:center;
+  margin-bottom:28px;
+}
+
+/* ESSAY SECTION */
+.essay{
+  display:flex;
+  flex-direction:column;
+  gap:24px;
+}
+.essay p{
+  background:var(--glass);
+  padding:20px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.02);
+}
+summary{
+  background:var(--glass);
+  padding:20px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.02);
+}
+
+/* INFO SECTION */
+.info-section{
+  margin-bottom:24px;
+}
+.info-section h2{
+  font-family:'Orbitron',sans-serif;
+  font-weight:500;
+  font-size:2rem;
+  margin-bottom:14px;
+  color:var(--accent);
+}
+.info-section p{
+  background:var(--glass);
+  padding:20px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.02);
+}
+.info-section a{
+  color:var(--accent);
+  text-decoration:none;
+  font-weight:600;
+  transition:color .3s ease;
+}
+.info-section a:hover{
+  color:#66ffff;
+}
+
+/* FOOTER */
+footer{
+  padding:20px;
+  border-top:1px solid rgba(255,255,255,0.08);
+  margin-top:20px;
+  font-size:1.6rem;
+  text-align:center;
+}
+
+/* DETAILS / DROPDOWNS */
+details{
+  background:var(--glass);
+  margin:14px 0;
+  padding:14px;
+  border-radius:10px;
+  border: 1px solid rgba(255,255,255,0.02);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+details[open]{transform:translateY(-4px);box-shadow:0 20px 40px rgba(0,0,0,0.6)}
+summary{
+  font-weight:600;
+  cursor:pointer;
+  list-style:none;
+  font-size:1.02rem;
+  color:#e6fbff;
+  outline:none;
+}
+details p{margin:10px 0;color:#dff6fb}
+
+/* FIGURES / IMAGES */
+figure{margin:10px 0;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+figure img{
+  max-width:32%;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.04);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    animation: none;
+  }
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>E-BUSINESS Site ASSIGNMENT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">E-BUSINESS Site ASSIGNMENT</div>
+    <ul class="nav">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#studies">My Studies</a></li>
+      <li><a href="#contact">Contact Me</a></li>
+    </ul>
+  </nav>
+
+  <main id="home" class="container">
+    <section class="essay">
+      <h1 class="page-title">My Journey in Gaming & E-Business</h1>
+      <p>
+        From the flashing lights of old-school arcades to the vast, connected worlds of today's digital games, my journey
+        with gaming has been a significant part of my life. This essay explores how my lifelong passion for gaming has
+        evolved, highlighting how it connects to my academic interest in e-business and technology.
+      </p>
+
+      <details open>
+        <summary>Early Days — Local Arcades</summary>
+        <p>
+          I was drawn to local arcade stores when I was just a little kid. The flashing lights, the sound of machines,
+          and the small crowd gathered around a cabinet felt like magic. Those afternoons in arcades were my first
+          taste of how games could make me feel—excited, curious, and eager to learn how to beat each machine.
+        </p>
+        <figure>
+          <img src="sources/arcade1.png" alt="An image of an arcade cabinet" />
+          <img src="sources/arcade2.jpg" alt="An image of a classic arcade machine" />
+          <img src="sources/arcade3.jpg" alt="An image of a a person playing an arcade game" />
+          <figcaption>Fig. 1.1: A sample of arcade nostalgia</figcaption>
+        </figure>
+      </details>
+
+      <details>
+        <summary>Exploring Game Worlds — The Digital Realm</summary>
+        <p>
+          Gaming today has moved far beyond arcades. I’ve explored vast open-world games and built my own worlds in
+          creative sandbox games. It's in these digital spaces that I've seen how stories can be interactive, allowing
+          players to shape the narrative.
+        </p>
+        <figure>
+          <img src="sources/digital1.png" alt="An image of an open world game" />
+          <img src="sources/digital2.png" alt="An image of a creative sandbox game" />
+          <figcaption>Fig. 1.2: A sample of modern gaming worlds</figcaption>
+        </figure>
+      </details>
+
+      <details>
+        <summary>Gaming as Community — The Social Side</summary>
+        <p>
+          Gaming isn't just a solitary hobby. Online communities, forums, and events bring people together, creating a
+          space for shared experiences. This social aspect has shown me the power of collaboration and communication
+          in a digital setting.
+        </p>
+      </details>
+
+      <details>
+        <summary>My E-Business Interest — Combining Passion and Purpose</summary>
+        <p>
+          I am interested in e-business because it is a way to combine my passion for gaming with practical skills.
+          From digital stores to online marketing, I am curious about the business models that support the gaming
+          industry and how they use technology to connect with players. I am passionate about learning how to use my
+          skills and love for gaming to create something valuable.
+        </p>
+      </details>
+
+    </section>
+  </main>
+
+  <section id="about" class="info-section container">
+    <h2>About Me</h2>
+    <p>
+      I am a student who loves gaming. Beyond playing, I am curious about how games are made, how communities form,
+      and how interactive stories impact people. I aim to balance my passion with study and future goals.
+    </p>
+  </section>
+
+  <section id="studies" class="info-section container">
+    <h2>My Studies</h2>
+    <p>
+      I study subjects relevant to e-business and technology. My studies help me understand the business and technical
+      sides of gaming and prepare me for projects where I can combine creativity and practical skills.
+    </p>
+  </section>
+
+  <section id="contact" class="info-section container">
+    <h2>Contact Me</h2>
+    <p>If you'd like to reach out, you can email me at: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 E-BUSINESS Site ASSIGNMENT</p>
+  </footer>
+
+  <script>
+    // Highlight nav item based on scroll / click
+    const navLinks = document.querySelectorAll('.nav a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', function() {
+        // Remove active class from all links
+        navLinks.forEach(item => item.classList.remove('active'));
+        // Add active class to the clicked link
+        this.classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
